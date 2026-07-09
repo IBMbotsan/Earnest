@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earnest — Idea Validation Report</title>
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#121821; --panel2:#0f151d; --line:#1e2836;
+    --ink:#e8edf4; --muted:#94a3b8; --dim:#64748b;
+    --go:#34d399; --warn:#fbbf24; --bad:#f87171; --accent:#7dd3fc;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;padding:32px 18px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:24px}
+  .kicker{color:var(--accent);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  h1{font-size:30px;margin:6px 0 4px;letter-spacing:-.02em}
+  .sub{color:var(--muted);font-size:14px}
+  .verdict{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:18px}
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;
+    font-weight:700;font-size:15px;border:1px solid}
+  .badge.go{color:var(--go);border-color:#1f5b46;background:rgba(52,211,153,.08)}
+  .score{font-size:13px;color:var(--muted)}
+  .score b{color:var(--ink);font-size:15px}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+    margin:34px 0 12px;font-weight:600}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px}
+  p{margin:0 0 10px}
+  .lead{font-size:16px;color:var(--ink)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--dim);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+  .bar{display:inline-flex;gap:3px;vertical-align:middle;margin-left:8px}
+  .seg{width:22px;height:7px;border-radius:2px;background:#1e2836}
+  .seg.on{background:var(--go)} .seg.mid{background:var(--warn)} .seg.low{background:var(--bad)}
+  .chip{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:6px;letter-spacing:.03em}
+  .chip.high{color:#fecaca;background:rgba(248,113,113,.14)}
+  .chip.med{color:#fde68a;background:rgba(251,191,36,.14)}
+  .chip.low{color:#bbf7d0;background:rgba(52,211,153,.14)}
+  ul{margin:4px 0 4px 2px;padding-left:18px} li{margin:6px 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .sig{border-left:3px solid var(--go);padding-left:12px;margin:10px 0}
+  .sig .why{color:var(--muted);font-size:13px}
+  .foot{color:var(--dim);font-size:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:14px}
+  .num{font-variant-numeric:tabular-nums}
+  strong.g{color:var(--go)} strong.w{color:var(--warn)} strong.b{color:var(--bad)}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Superstack · Validation Sprint</div>
+    <h1>Earnest — Idea Validation</h1>
+    <div class="sub">Stake USDG on Solana, earn it back for each verified day you keep a habit or stay sober · Validated 2026-07-09</div>
+    <div class="verdict">
+      <span class="badge go">● GO — validate the wedge, then build</span>
+      <span class="score">Score <b>9 / 15</b>&nbsp;&nbsp;·&nbsp;&nbsp;Confidence <b>0.55</b> (medium)</span>
+    </div>
+  </header>
+
+  <div class="panel">
+    <p class="lead">The <b>category</b> is proven and the <b>Solana lane is unwon</b> — but demand for <em>this specific on-chain execution</em> is unvalidated, and the crypto-necessity argument is the thing to defend. Verdict: build, but run a one-week demand-and-wedge sprint first. This is a conditional go, not a green light to build blind.</p>
+  </div>
+
+  <h2>Scorecard</h2>
+  <div class="panel">
+    <table>
+      <tr><th>Dimension</th><th>Score</th><th>Read</th></tr>
+      <tr><td>Founder-fit</td>
+        <td class="num">2/3 <span class="bar"><span class="seg on"></span><span class="seg on"></span><span class="seg"></span></span></td>
+        <td>Crypto-native, fast agentic builder (proven this session). Gap: no behavioral-health domain edge or existing wellness audience.</td></tr>
+      <tr><td>MVP speed</td>
+        <td class="num">2/3 <span class="bar"><span class="seg on"></span><span class="seg on"></span><span class="seg"></span></span></td>
+        <td>Devnet demo in ~2 wks; a <em>money-safe</em> mainnet MVP is ~4–5 wks. Anchor escrow + USDG are well-trodden; verification integrations add time.</td></tr>
+      <tr><td>Distribution</td>
+        <td class="num">1/3 <span class="bar"><span class="seg low"></span><span class="seg"></span><span class="seg"></span></span></td>
+        <td><strong class="b">Weakest link.</strong> Target users (people fighting addiction) are not crypto-native; wallet + USDG onboarding is heavy friction, and there's no existing channel.</td></tr>
+      <tr><td>Market-pull</td>
+        <td class="num">2/3 <span class="bar"><span class="seg on"></span><span class="seg on"></span><span class="seg"></span></span></td>
+        <td>Strong category pull (people pay for commitment devices today); pull for the <em>USDG-staked</em> version from the target population is unproven.</td></tr>
+      <tr><td>Revenue</td>
+        <td class="num">2/3 <span class="bar"><span class="seg on"></span><span class="seg on"></span><span class="seg"></span></span></td>
+        <td>Clean model — deposit fee + premium + B2B contingency-management-as-a-service (a reimbursed category). Category willingness-to-pay is proven; crypto ARPU/retention is not.</td></tr>
+    </table>
+  </div>
+
+  <h2>Demand signals (concrete, not vibes)</h2>
+  <div class="panel">
+    <div class="sig"><b>1 · A proven paid category exists off-chain.</b>
+      <div class="why">StickK (Yale, since 2008), Beeminder, Forfeit, HealthyWage and DietBet all take real money to stake on habits — HealthyWage/DietBet are revenue-generating businesses. Rubric: "people pay for a manual version." <b>Strong.</b></div></div>
+    <div class="sig"><b>2 · The mechanic is clinically validated and funded.</b>
+      <div class="why">Contingency management — paying for verified abstinence — is evidence-based and funded by government/Medicaid programs (e.g. California CalAIM recovery incentives, VA). Rubric: "budget behind the need." <b>Strong.</b></div></div>
+    <div class="sig"><b>3 · Repeated builder attempts on Solana, none won.</b>
+      <div class="why">107 projects in Colosseum's "Blockchain-Incentivized Fitness &amp; Wellness" cluster, incl. direct analogs Coping (staking for sobriety) and HabitStake — only 3 winners (~2.8%). Rubric: "multiple teams tried and failed → problem real, solution hard." <b>Strong.</b></div></div>
+    <p class="why" style="color:var(--warn);margin-top:12px">⚠ All three validate the <em>category</em>, not Earnest's on-chain/USDG execution with real users. That gap is exactly what the sprint below must close.</p>
+  </div>
+
+  <h2>Competition — is anyone live on Solana?</h2>
+  <div class="panel">
+    <p><b>On Solana: no shipped competitor.</b> Coping, HabitStake and Pulse are solo hackathon entries with no working product, no prize, and no traction. The lane is open.</p>
+    <p><b>Off-chain: mature incumbents.</b> StickK, Forfeit, HealthyWage, DietBet are live and monetizing — but none offer trustless custody or verification-gated release. That's the seam Earnest cuts through. <span class="chip med">Crowdedness 107 · 3 winners</span> <span class="dim" style="color:var(--dim)">— source: Colosseum Copilot</span></p>
+  </div>
+
+  <h2>Crypto necessity — "what breaks if you remove the blockchain?"</h2>
+  <div class="panel">
+    <p>Honestly: <strong class="w">the core mechanic still works without crypto</strong> — that's exactly how StickK and Forfeit operate (they hold your card and charge on failure). So the blockchain is <strong class="w">value-adding, not strictly necessary</strong> — and that is this idea's single biggest vulnerability.</p>
+    <p>What crypto genuinely adds, and must be made the deliberate wedge:</p>
+    <ul>
+      <li><b>Trustless custody</b> — funds sit in a program escrow, not a company account. This removes the #1 objection to commitment apps ("why trust them to give my money back?") and unlocks larger stakes.</li>
+      <li><b>Auditable payouts</b> — every release and forfeit is public and provable.</li>
+      <li><b>Global stablecoin rails</b> — USDG reaches users without US/India banking access, and makes cheap daily micro-releases viable.</li>
+    </ul>
+    <p><b>Verdict:</b> defensible, but only if trustless custody + global access are the loud, central promise. If Earnest just reskins Forfeit with a wallet, the chain is ornamental friction.</p>
+  </div>
+
+  <h2>Risk map</h2>
+  <div class="panel">
+    <div class="grid">
+      <div>
+        <p><b>Technical</b></p>
+        <ul>
+          <li>Verification / oracle gaming (spoofed proof, borrowed samples) <span class="chip high">HIGH</span></li>
+          <li>Escrow fund-safety bugs — real money <span class="chip high">HIGH</span></li>
+          <li>Attestor key security <span class="chip med">MED</span></li>
+        </ul>
+      </div>
+      <div>
+        <p><b>Regulatory</b></p>
+        <ul>
+          <li>Gambling / prize-law framing (staking on outcomes) <span class="chip high">HIGH</span></li>
+          <li>India crypto tax (30% + 1% TDS) friction <span class="chip high">HIGH</span></li>
+          <li>Deposit-taking / money transmission <span class="chip med">MED</span></li>
+          <li>Vulnerable-population duty of care <span class="chip med">MED</span></li>
+        </ul>
+      </div>
+      <div>
+        <p><b>Market</b></p>
+        <ul>
+          <li>Crypto onboarding for non-crypto users <span class="chip high">HIGH</span></li>
+          <li>CAC / distribution channel <span class="chip high">HIGH</span></li>
+          <li>Retention past one challenge <span class="chip med">MED</span></li>
+        </ul>
+      </div>
+      <div>
+        <p><b>Team</b></p>
+        <ul>
+          <li>Solo (every Solana analog was solo &amp; unshipped) <span class="chip med">MED</span></li>
+          <li>Behavioral-health domain gap <span class="chip med">MED</span></li>
+          <li>Build capability <span class="chip low">LOW</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2>Integration vs. build</h2>
+  <div class="panel">
+    <p>The daily-accrual + attestation-gated release + forfeit-to-charity logic is <b>legitimately custom</b> — Earnest is the protocol layer, so a lean Anchor escrow is the right call (not penalized). Keep the custom surface minimal: <b>integrate</b> the USDG SPL token program, wallet adapters, Helius indexing, and off-the-shelf verification APIs (Strava / Apple Health / cotinine review) rather than building them. Keep verification off-chain to shrink the audit surface.</p>
+  </div>
+
+  <h2>Next steps — a 1-week validation sprint (before heavy build)</h2>
+  <div class="panel">
+    <ul>
+      <li><b>Willingness-to-stake test.</b> Put a landing page + waitlist in front of 20–30 target users; ask them to <em>pre-commit a stake amount</em> (even a $1 hold), not just "would you use this." Real deposits &gt; opinions.</li>
+      <li><b>Prove the wedge.</b> In messaging tests, lead with "your money is locked in code, not with us" and "get it all back." Measure whether trustless-custody framing beats a plain "habit app."</li>
+      <li><b>De-risk verification.</b> Pick the two cheapest hard-to-fake proofs (exercise via Strava/Health, nicotine via cotinine-strip photo) and prototype the attestation flow first — it's the moat.</li>
+      <li><b>Regulatory read.</b> One paid hour with counsel on gambling/prize framing + deposit custody in your launch jurisdictions before mainnet.</li>
+      <li><b>Distribution experiment.</b> Find one channel (a recovery community, a quantified-self / sobriety subreddit, a Superteam cohort) and test whether you can reach users who are both motivated <em>and</em> crypto-capable.</li>
+      <li><b>Then build.</b> Proceed to PRD Phase 1 (escrow + fund-safety tests) in parallel with the sprint — the escrow is safe to build regardless of the demand read.</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    Sources: Colosseum Copilot (cluster v1-c17, 107 projects, 3 winners); category incumbents StickK / Beeminder / Forfeit / HealthyWage / DietBet; contingency-management literature. Scoring per superstack validation framework (founder-fit · MVP-speed · distribution · market-pull · revenue). This is a decision aid, not investment or legal advice.
+  </div>
+</div>
+</body>
+</html>
